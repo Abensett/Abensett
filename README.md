@@ -10,10 +10,10 @@ Currently deep into binary exploitation and anything I can automate. I go local,
 
 ## Stack
 
-- **Identity & Endpoint**: Okta, Okta Workflows, SCIM, Google Workspace, Kandji (MDM), Cloudflare Zero Trust
-- **Security**: Datadog SIEM, binary exploitation, reverse engineering
-- **Languages**: C, C++, Python, Bash, x86-64 assembly
-- **Infrastructure**: Linux, Docker, Git, MCP
+- **Identity & Endpoint** ![Okta](https://img.shields.io/badge/Okta-30363d?style=flat-square&logo=okta&logoColor=white) ![Okta Workflows](https://img.shields.io/badge/Okta_Workflows-30363d?style=flat-square&logo=okta&logoColor=white) ![SCIM](https://img.shields.io/badge/SCIM-30363d?style=flat-square) ![Google Workspace](https://img.shields.io/badge/Google_Workspace-30363d?style=flat-square&logo=google&logoColor=white) ![Kandji](https://img.shields.io/badge/Kandji_MDM-30363d?style=flat-square) ![Cloudflare Zero Trust](https://img.shields.io/badge/Cloudflare_Zero_Trust-30363d?style=flat-square&logo=cloudflare&logoColor=white)
+- **Security** ![Datadog SIEM](https://img.shields.io/badge/Datadog_SIEM-30363d?style=flat-square&logo=datadog&logoColor=white) ![Binary Exploitation](https://img.shields.io/badge/Binary_Exploitation-30363d?style=flat-square) ![Reverse Engineering](https://img.shields.io/badge/Reverse_Engineering-30363d?style=flat-square)
+- **Languages** ![C](https://img.shields.io/badge/C-30363d?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C++-30363d?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-30363d?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-30363d?style=flat-square&logo=gnubash&logoColor=white) ![x86-64 ASM](https://img.shields.io/badge/x86--64_ASM-30363d?style=flat-square&logo=assemblyscript&logoColor=white)
+- **Infrastructure** ![Linux](https://img.shields.io/badge/Linux-30363d?style=flat-square&logo=linux&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-30363d?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-30363d?style=flat-square&logo=git&logoColor=white) ![MCP](https://img.shields.io/badge/MCP-30363d?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 
 ## Projects
 
